@@ -101,6 +101,9 @@ efficiency analysis for bulk materials using Python. 2026; https://arxiv.org/abs
 * Alex M. Ganose, Adam J. Jackson, David O. Scanlon. sumo: Command-line tools for plotting and analysis of periodic ab
   initio calculations. Journal of Open Source Software, 2018 3 (28), 717, doi:10.21105/joss.00717.
 
+Papers that use `solphin` are listed on the [Publications](https://solphin.readthedocs.io/en/latest/publications.html)
+page; add yours with a pull request or issue.
+
 ## Acknowledgements
 
 The developers Philippa U. Cox, Peter P. Russell and Louie Slocombe would like to thank Alexander G. Squires, Andrea Crovetto and David

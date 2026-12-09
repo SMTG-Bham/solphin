@@ -47,3 +47,4 @@ If you use ``solphin`` in your work, please cite the following:
    tutorials
    api
    formalism
+   publications

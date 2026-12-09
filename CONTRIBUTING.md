@@ -26,6 +26,11 @@ Open an issue describing the physics or workflow you want to support and how you
 substantial, please do this before writing code — it is much easier to agree on an approach up front than to rework a
 finished pull request.
 
+### Adding your paper
+
+Published work using `solphin`? Add it to [docs/source/publications.md](docs/source/publications.md) with a pull
+request, or open an issue with the reference.
+
 ### Asking a question
 
 Questions about using the code are also welcome as issues. Please check the
