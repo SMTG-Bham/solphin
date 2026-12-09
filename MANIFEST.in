@@ -2,6 +2,7 @@ include LICENSE
 include README.md
 include CITATION.cff
 include CONTRIBUTING.md
+include CHANGELOG.md
 include CODE_OF_CONDUCT.md
 include environment.yml
 

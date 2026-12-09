@@ -68,7 +68,8 @@ pseudopotentials configured through `$HOME/.pmgrc.yaml`, as described under "VAS
    `.github/workflows/test.yml`, the documentation build in `.github/workflows/docs.yml`, and the packaging checks in
    `.github/workflows/package.yml` — so running them first saves a round trip.
 4. Open a pull request against `main`, explaining what the change does and why. Link any related issue. If the change
-   affects results, include a before/after plot or numbers.
+   affects results, include a before/after plot or numbers. Add a line under `[Unreleased]` in
+   [CHANGELOG.md](CHANGELOG.md) for anything users would notice.
 
 Please keep unrelated reformatting out of the diff; it makes review much harder.
 
@@ -208,12 +209,14 @@ hand.
 
 To cut a release:
 
-1. Bump the version in **both** [pyproject.toml](pyproject.toml) and [CITATION.cff](CITATION.cff). They are kept in
-   step by hand, like `pyproject.toml` and `environment.yml` above, and the release workflow refuses to publish if the
-   two disagree. The version is hard-coded rather than derived from the tag, so `git tag` alone changes nothing.
+1. Rename `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md) to `[X.Y.Z] - date`, add a fresh empty `[Unreleased]`, and
+   update the compare links at the bottom. Bump the version in **both** [pyproject.toml](pyproject.toml) and
+   [CITATION.cff](CITATION.cff). They are kept in step by hand, like `pyproject.toml` and `environment.yml` above,
+   and the release workflow refuses to publish if the two disagree. The version is hard-coded rather than derived from the tag, so `git tag` alone changes nothing.
 2. Merge that to `main` and let CI go green.
 3. Draft a GitHub Release against `main`, tagging it `vX.Y.Z` -- the leading `v` is the convention the workflow
-   enforces against the version in `pyproject.toml`. Nothing is uploaded while the release is a draft.
+   enforces against the version in `pyproject.toml`. Paste that version's changelog section in as the notes. Nothing
+   is uploaded while the release is a draft.
 4. Publish the release. The workflow re-runs the full `package.yml` build and its artefact checks, then uploads that
    exact artefact. If the `pypi` environment has required reviewers configured, the upload waits for an approval.
 
