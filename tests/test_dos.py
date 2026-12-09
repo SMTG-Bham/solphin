@@ -5,7 +5,7 @@ which is the standard three-dimensional parabolic-band relation. That makes it
 invertible: build a DOS for a chosen mass and require the mass back.
 
 Note the import style. dos.py defines a public helper literally named
-test_dos_mass_windows; importing that name into this module's namespace would
+dos_mass_windows; importing that name into this module's namespace would
 have pytest collect it as a test and error on a missing fixture. Everything is
 reached through the module instead.
 """
@@ -191,7 +191,7 @@ def test_get_dos_effective_mass_matches_compute_dos(
 
 def test_dos_mass_windows_widen_the_fit(dos_vasprun: Path) -> None:
     """Wider windows admit more points; reached through the module to avoid collection."""
-    rows = dos.test_dos_mass_windows(
+    rows = dos.dos_mass_windows(
         str(dos_vasprun), carrier="electrons", windows=(0.05, 0.1, 0.2)
     )
 
@@ -305,7 +305,7 @@ def test_castep_compute_dos_m_eff_override(castep_dos_bands: Path) -> None:
 
 def test_castep_dos_mass_windows_sweep(castep_dos_bands: Path) -> None:
     """The window sweep threads code= through to each fit."""
-    rows = dos.test_dos_mass_windows(
+    rows = dos.dos_mass_windows(
         str(castep_dos_bands), carrier="electrons", windows=(0.1, 0.2), code="castep"
     )
 
