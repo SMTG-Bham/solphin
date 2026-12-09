@@ -10,14 +10,19 @@ type: software
 authors:
   - given-names: Philippa U
     family-names: Cox
-    email: puc369@.bham.ac.uk
+    email: puc369@bham.ac.uk
     affiliation: University of Birmingham
     orcid: 'https://orcid.org/0009-0007-2949-8542'
   - given-names: Peter P
     family-names: Russell
-    email: ppr466@.bham.ac.uk
+    email: ppr466@bham.ac.uk
     affiliation: University of Birmingham
     orcid: 'https://orcid.org/0009-0007-8545-7956'
+  - given-names: Romain
+    family-names: Claes
+    email: r.claes@bham.ac.uk
+    affiliation: University of Birmingham
+    orcid: 'https://orcid.org/0009-0000-5746-7419'
   - given-names: Andrea
     family-names: Crovetto
     email: ancro@dtu.dk
