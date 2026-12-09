@@ -719,7 +719,7 @@ def get_dos_effective_mass(
     )
 
 
-def test_dos_mass_windows(
+def dos_mass_windows(
         dos_vasprun: str,
         carrier: str = "electrons",
         windows: tuple[float, ...] = (0.05, 0.10, 0.15, 0.20, 0.30),
@@ -1132,7 +1132,7 @@ def _check_dos_fit_quality(
         "  Fitting-window behaviour:"
     )
 
-    test_dos_mass_windows(
+    dos_mass_windows(
         dos_vasprun=dos_vasprun,
         carrier=result.carrier,
         windows=windows,

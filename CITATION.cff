@@ -35,7 +35,7 @@ authors:
     email: d.o.scanlon@bham.ac.uk
     affiliation: University of Birmingham
     orcid: 'https://orcid.org/0000-0001-9174-8601'
-version: 1.0.0
+version: 1.1.0
 repository-code: 'https://github.com/SMTG-Bham/solphin'
 license: MIT
 preferred-citation:
